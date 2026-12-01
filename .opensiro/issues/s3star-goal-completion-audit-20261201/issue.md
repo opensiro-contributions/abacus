@@ -31,7 +31,7 @@ States are ownership categories, not quality ranks.
 **Expected user benefit:** HYPOTHETICAL fewer premature completions.
 **Architectural sufficiency argument:** explicit independent actor inspects pinned evidence, returns verdict; rework reaches later turn.
 ## 3. Existing native work versus missing construction
-**Track A — native coverage:** https://github.com/empero-org/abacus/blob/79f7a7292bf061323cb93d1394487df57d8b7b99/src/goal.rs#L198-L225, roles.rs, subagent.rs, safety.rs; #18 rollback and #19 concurrent reads, bodies and files inspected, full diffs/history pending.
+**Track A — native coverage:** https://github.com/empero-org/abacus/blob/79f7a7292bf061323cb93d1394487df57d8b7b99/src/goal.rs#L198-L225, roles.rs, subagent.rs, safety.rs; #18 rollback and #19 concurrent reads, bodies and files inspected, open technical PR diffs screened; no equivalent found within bounded scope.
 **Track B — independent on-top C construction:** reuse roles and read-only explorer; intercept agent-requested completion.
 **Distinctness and falsifier:** safety permission/rollback are not completion audit; equivalent independent outcome closure refutes need.
 ## 4. Priorities and minimum sufficient result
@@ -53,7 +53,7 @@ NOT_MEASURED: matched false completion, latency, tokens, effort.
 ## 8. Decision / handoff
 **Proposal-stage decision:** GO
 **Research disposition:** NEEDS_EVIDENCE
-**Decision reason / next permitted step:** architectural hypothesis; initial PAUSE/DORMANT, RESUME and history/payload gates required.
+**Decision reason / next permitted step:** architectural hypothesis; ACTIVE/ALLOW by explicit owner RESUME; exact history/payload and publication consent gates required.
 **Agent/developer handoff:** [constructor-sufficiency.md](constructor-sufficiency.md) and [roadmap.md](roadmap.md).
 **Rights and publication:** modified MIT attribution; no outward publication, implementation, or Index change.
 **AI disclosure:** Prepared with AI assistance; no native tests or independent human review.

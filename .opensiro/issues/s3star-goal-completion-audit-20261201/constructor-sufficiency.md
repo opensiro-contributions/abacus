@@ -14,9 +14,9 @@
 ## 2. Source-pinned baseline and parallel native Track A / on-top Track B
 **Original native workflow:** https://github.com/empero-org/abacus/blob/79f7a7292bf061323cb93d1394487df57d8b7b99/src/goal.rs#L127-L225 goal_update sets status; after_turn repeats active goals.
 **Closest existing solution:** https://github.com/empero-org/abacus/blob/79f7a7292bf061323cb93d1394487df57d8b7b99/src/subagent.rs read-only explore; https://github.com/empero-org/abacus/blob/79f7a7292bf061323cb93d1394487df57d8b7b99/src/roles.rs role resolver; https://github.com/empero-org/abacus/blob/79f7a7292bf061323cb93d1394487df57d8b7b99/src/safety.rs permission review.
-**Relevant original Issues/PRs:** #18 rollback and #19 concurrent reads; bodies and file lists read, full diff/history pending; no equivalent advertised.
+**Relevant original Issues/PRs:** #18 rollback and #19 concurrent reads; bodies and file lists read, open technical PR diffs screened; no equivalent found within bounded scope; no equivalent advertised.
 **On-top distinctness:** Neither checkpoint nor read batching constructs an independent completion decision.
-**Source ambiguity / rights blockers:** Full competing diffs and archive pending, owner PAUSE after bootstrap.
+**Source ambiguity / rights blockers:** Open technical PR diffs screened; no equivalent found within bounded scope; owner ACTIVE/ALLOW.
 ## 3. Minimal complete S3* first-party C construction
 **Required property:** Developer composes independent outcome audit owner with read-only evidence and corrective feedback to ongoing goal.
 | Native seam | Proposed edit | Legitimate owner and closure |
@@ -44,7 +44,7 @@
 **Validation state:** NOT_RUN
 **Ownership of truth:** Profile semantics; Skills classification; Index accepted assessment; original implementation; receipt case decisions.
 **Cost status:** NOT_MEASURED.
-**Next permitted action:** Owner RESUME then verify history and source, exact payload and consent; no code or publication.
+**Next permitted action:** Verify exact history and source, payload and consent; no code or publication.
 **Human backlink:** [issue.md](issue.md).
 **case receipt:** [roadmap.md](roadmap.md).
 **AI disclosure:** Prepared with AI assistance, no independent human review or tests.
