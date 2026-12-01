@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "20261201T145949Z--owner-abacus-resume",
+  "recorded_at": "2026-12-01T14:59:49Z",
+  "actor": "xLagerFeuer (owner instruction in current conversation; recorded by AI)",
+  "kind": "DECISION",
+  "decision": "RESUME",
+  "case_id": "s3star-goal-completion-audit-20261201",
+  "evidence_urls": [
+    "https://github.com/opensiro-contributions/abacus/commit/b5b823f9639ab46862d30b018c4089454d08130d"
+  ],
+  "next_action": "ACTIVE/ALLOW; reconcile exact Roadmap issue and obtain separate owner publication consent"
+}

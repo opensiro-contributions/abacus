@@ -2,8 +2,8 @@
   "schema_version": 1,
   "original_repository": "empero-org/abacus",
   "working_fork": "opensiro-contributions/abacus",
-  "attention": "DORMANT",
-  "owner_control": "PAUSE",
-  "last_event_id": null,
-  "updated_at": "2026-12-01T14:16:20Z"
+  "attention": "ACTIVE",
+  "owner_control": "ALLOW",
+  "last_event_id": "20261201T145949Z--owner-abacus-resume",
+  "updated_at": "2026-12-01T14:59:49Z"
 }
